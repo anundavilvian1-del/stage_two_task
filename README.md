@@ -1,30 +1,33 @@
 # stage_two_task
 single cell RNA sequencing workflow
-1.  Cells I identify: cluster 0=neutrophils, cluster 1= kupffer cells, cluster 2= monocytes, cluster 3 = microglia
-2.  The role of these cells in peripheral immunity
+1\. What cell types did you identify?
 
-Neutrophils - short-lived innate phagocytes, first responders to bacterial infection
+Neutrophils, gamma delta T cells, nuocytes, NK cells, Naive B cells, platelets, plasma cells, monocytes
 
-Kupffer cells - specialised macrophages in the liver that act as the first line of defense
+2\. Explain the biological role of each cell type
 
-Monocytes - differentiate into microphages or dendritic cells , they play a role in inflammatory and anti-inflammatory processes in immune responses.
+Neutrophils: first responders to bacteria and viruses, destroy microorganisms through ingestion and enzyme release
 
-Microglia - protects the brain from damage or infection
+Gamma delta T cells: bridge innate and adaptive immunity through unique receptors and rapidly respond to infections by killing target cells. These cells also promote inflammation and activate other adaptive immune cells by secreting cytokines.
 
-1.  This is **not** a bone marrow tissue due to the following reasons:
+Nuocytes: mediators of type 2 immune responses against parasitic worm infections
 
-The expected cells in a bone marrow tissue would be: erythroblasts, megakaryocytes, hematopoietic cells and dendritic cell precursors yet what is present in my figures are neutrophils, monocytes and Tcells.
+NK (natural killer) cells: kill infected and cancerous cells without needing prior recognition
 
-There is dominance in neutrophils and monocytes with relatively fewer erythroid cells ; this shows peripheral blood not unsorted bone marrow tissue.
+naive B cells: B cells that have not encountered an antigen, and thus have not yet differentiated into plasma cells and memory B cells
 
-There are no clear progenitor clusters that would normally appear in a bone marrow i.e CD34-signature or HSC genes.
+platelets: form clots via aggregation
 
-1.  The patient is most likely to be infected. This is why:
+plasma cells: produce antibodies that recognise and bind to antigens
 
-The neutrophils are the dominant cluster indicating acute bacterial infection.
+monocytes: differentiate into macrophages that perform phagocytosis on pathogens and dendritic cells that present foreign materials to T cells
 
-Monocytes are present and appear to be expanded indicating innate immune activation.
+3\. Is the tissue source really bone marrow? Justify your answer
 
-Absence of NK cells eliminates strong viral infection.
+The tissue source for the data is unlikely to be bone marrow, as cell annotation of the clusters reveals that no hematopoietic stem cells (HSCs) or mesenchymal stem cells (MSCs) are present in the sample. HSCs and MSCs are important progenitors of blood cells and other cells that support the bone and bone marrow. HSCs differentiate into all kinds of blood cells through hematopoiesis, while MSCs differentiate into fibroblasts, osteoblasts, and adipocytes, helping in the creation of the bone marrow's supportive structure, known as the stroma.
 
-The lymphocytes are present but not dominant. This lymphocyte depletion suggests systemic inflammatory response or acute infection.
+The presence of platelets, neutrophils, monocytes, and lymphocytes indicates that the sample was likely taken from human peripheral blood. However, the presence of naive B cells may indicate that the sample was taken from a human spleen, as naive B cells, neutrophils, nuocytes, and monocytes can be found in the spleen.
+
+4\. Based on the relative abundance of cell types, is the patient healthy or infected?
+
+The patient is likely infected based on the higher abundance of various immune cells compared to platelets. It is likely that the infection was in the early stages when the sample was taken, during which the patient's innate immunity is more active. This is indicated by the higher abundance of gamma delta T cells, nuocytes, and NK cells, which are all components of innate immunity. The patient's adaptive immunity has likely started recognising the infectious agent, based on the presence of plasma cells. Furthermore, the increased monocytes and neutrophils may indicate an inflammatory response to the infection.
